@@ -1,0 +1,9 @@
+Line 4: [], size=0
+Line 6: [0, 0, 0, 0, 0], size=5
+Line 8: [1, 2], size=2
+Line 10: [2, 2], size=2
+Line 12: 3
+Line 14: [3, 2, 4], size=3
+Line 15: Index is out of range!
+Line 16: Index is out of range!
+Line 17: [3, 2, 4], size=3

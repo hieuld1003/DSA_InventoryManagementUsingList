@@ -1,0 +1,17 @@
+List1D - int
+------------------------------
+init_empty
+toString
+init_num 5
+toString
+init_array 2 1 2
+toString
+init_other 2 2 2
+toString
+set 0 3
+get 0
+add 4
+operator<<
+set 10 3
+get 10
+toString

@@ -1,0 +1,143 @@
+137 - XArrayList - int
+itemEqual = null
+deleteUserData = null
+capacity = 5
+---------VO-TIEN---------SHIBA---------VO-TIEN---------
+print_item2str null
+contains 11 
+print_item2str null
+add_index -1 2 
+print_item2str null
+contains 12 
+print_item2str null
+add 0 
+print_item2str null
+add_index -1 2 
+print_item2str null
+clear 
+print_item2str null
+add_index -1 18 
+print_item2str null
+clear 
+print_item2str null
+clear 
+print_item2str null
+add 0 
+print_item2str null
+indexOf 1 
+print_item2str null
+add 1 
+print_item2str null
+clear 
+print_item2str null
+clear 
+print_item2str null
+add 19 
+print_item2str null
+indexOf 6 
+print_item2str null
+add 7 
+print_item2str null
+add_index 2 16 
+print_item2str null
+add_index 1 10 
+print_item2str null
+contains 13 
+print_item2str null
+contains 4 
+print_item2str null
+contains 4 
+print_item2str null
+add 19 
+print_item2str null
+add_index 1 14 
+print_item2str null
+indexOf 15 
+print_item2str null
+contains 5 
+print_item2str null
+add 5 
+print_item2str null
+add_index 3 0 
+print_item2str null
+add 10 
+print_item2str null
+get 3 
+print_item2str null
+get 2 
+print_item2str null
+add_index 5 15 
+print_item2str null
+add_index 1 5 
+print_item2str null
+add_index 5 11 
+print_item2str null
+indexOf 14 
+print_item2str null
+add 16 
+print_item2str null
+clear 
+print_item2str null
+add 19 
+print_item2str null
+add_index 1 19 
+print_item2str null
+clear 
+print_item2str null
+add_index -1 10 
+print_item2str null
+clear 
+print_item2str null
+add_index 0 6 
+print_item2str null
+contains 1 
+print_item2str null
+clear 
+print_item2str null
+get -1 
+print_item2str null
+add 12 
+print_item2str null
+indexOf 12 
+print_item2str null
+get 1 
+print_item2str null
+get 0 
+print_item2str null
+contains 1 
+print_item2str null
+add 0 
+print_item2str null
+add_index 1 3 
+print_item2str null
+add_index -1 11 
+print_item2str null
+add_index 0 0 
+print_item2str null
+add 9 
+print_item2str null
+clear 
+print_item2str null
+add 6 
+print_item2str null
+add_index 0 0 
+print_item2str null
+contains 17 
+print_item2str null
+add_index 1 15 
+print_item2str null
+add 14 
+print_item2str null
+get -1 
+print_item2str null
+add 4 
+print_item2str null
+indexOf 6 
+print_item2str null
+get -1 
+print_item2str null
+clear 
+print_item2str null
+add 3 
+print_item2str null
+---------VO-TIEN---------SHIBA---------VO-TIEN---------
